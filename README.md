@@ -13,11 +13,13 @@ I'm an engineering student who likes building small tools that work: CLI utiliti
 **[Price Drop Tracker Bot](https://github.com/Amineimmo/price-drop-tracker-bot)**
 Python automation bot that tracks product prices and alerts me when they drop.
 
-**[PDFMate](https://github.com/Amineimmo/PDFMate)**
-Python CLI utility for processing and converting PDFs.
-
 **[Hex Viewer V1](https://github.com/Amineimmo/Hex-viewer-V1)**
 C command-line tool for inspecting binary files in hex and ASCII.
+
+**[Http server from scratch using C++(Not finished yet)](https://github.com/Amineimmo/cpp-http-server)**
+HTTP/1.1 server built from scratch in C++20 using Linux POSIX sockets, without networking frameworks or third-party HTTP libraries.
+
+
 
 ## Activity
 
